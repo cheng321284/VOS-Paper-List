@@ -1,3 +1,5 @@
+
+
 # Semi-Supervised Video Object Segmentation(VOS) Paper List
 
 ___
@@ -55,7 +57,7 @@ ___
 |__VideoMatch__|VideoMatch: Matching based Video Object Segmentation|Yuan-Ting Hu, Jia-Bin Huang, Alexander G. Schwing|UIUC|__ECCV 2018__|[`paper`](https://arxiv.org/abs/1809.01123v1)|
 |__VOSLSE__|Video Object Segmentation by Learning Location-Sensitive Embeddings|Hai Ci, Chunyu Wang, Yizhou Wang|Peking University, MSRA|__ECCV 2018__|[`paper`](http://openaccess.thecvf.com/content_ECCV_2018/html/Hai_Ci_Video_Object_Segmentation_ECCV_2018_paper.html)|
 |__GRFP__|Semantic Video Segmentation by Gated Recurrent Flow Propagation|David Nilsson, Cristian Sminchisescu|Lund University|__CVPR 2018__|[`paper`](http://openaccess.thecvf.com/content_cvpr_2018/papers/Nilsson_Semantic_Video_Segmentation_CVPR_2018_paper.pdf)              [`github`](https://github.com/D-Nilsson/GRFP)|
-|__DVSN__|Dynamic Video Segmentation Network|Yu-Syuan Xu, Tsu-Jui Fu, Hsuan-Kung Yang, Chun-Yi Lee|National Tsing Hua Uiversity|__CVPR 2018__|[`paper`](http://openaccess.thecvf.com/content_cvpr_2018/papers/Xu_Dynamic_Video_Segmentation_CVPR_2018_paper.pdf)   [`github`](https://github.com/XUSean0118/DVSNet)|
+|__DVSN__|Dynamic Video Segmentation Network|Yu-Syuan Xu, Tsu-Jui Fu, Hsuan-Kung Yang, Chun-Yi Lee|National Tsing Hua University|__CVPR 2018__|[`paper`](http://openaccess.thecvf.com/content_cvpr_2018/papers/Xu_Dynamic_Video_Segmentation_CVPR_2018_paper.pdf)   [`github`](https://github.com/XUSean0118/DVSNet)|
 |__Low-Latency__|Low-Latency Video Semantic Segmentation|Yule Li, Jianping Shi, Dahua Lin|CAS, SenseTime, CUHK|__CVPR 2018__|[`paper`](https://arxiv.org/abs/1804.00389)|
 |__CNN in MRF__|CNN in MRF: Video Object Segmentation via Inference in A CNN-Based Higher-Order Spatio-Temporal MRF|Linchao Bao, Baoyuan Wu, Wei Liu|Tencent AI Lab|__CVPR 2018__|[`paper`](https://arxiv.org/abs/1803.09453)|
 |__GCRF__|Deep Spatio-Temporal Random Fields for Efficient Video Segmentation|Siddhartha Chandra, Camille Couprie, Iasonas Kokkinos|INRIA GALEN, Facebook|__CVPR 2018__|[`paper`](https://arxiv.org/abs/1807.03148)|
